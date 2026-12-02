@@ -36,7 +36,7 @@ export default abstract class AbstractRiddle {
     }
 
     readInput(): string[] {
-        const filePath = `../../aoc/y${this.year}/files/day${this.day}.txt`;
+        const filePath = `../../aoc/y${this.year}/files/day${this.day}`;
         const contents =  fs.readFileSync(filePath, { encoding: 'utf8', flag: 'r' });
         return contents.split('\n');
     }

@@ -2,7 +2,7 @@ import AbstractRiddle from '../../src/JS/AbstractRiddle';
 
 class Y2026_Day01_1 extends AbstractRiddle {
 
-    riddle: string = "TEST";
+    riddle: string = "What do you get if you multiply together the three IDs which appear most often?";
 
     run(input: string[]): number {
         const ns: number[] = [];
